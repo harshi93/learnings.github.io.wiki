@@ -26,3 +26,4 @@
 26. [Awesome Ansible](https://github.com/ansible-community/awesome-ansible?tab=readme-ov-file#videos)
 27. [Project Learn](https://projectlearn.io/#categories)
 28. [Baeldung For SPBoot](https://www.baeldung.com/start-here)
+29. [Linux Goodies](https://linuxjourney.com)
