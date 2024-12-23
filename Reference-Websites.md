@@ -33,3 +33,4 @@
 33. [App Dev Good Reads](https://github.com/myshov/awesome-mobile-web-development)
 34. [Awesome React](https://github.com/enaqx/awesome-react)
 35. [Awesome OSS](https://github.com/sereneblue/awesome-oss)
+36. [PyQt tutorials](https://www.pythonguis.com/pyqt6-tutorial/#menu)
