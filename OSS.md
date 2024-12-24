@@ -1,0 +1,7 @@
+[Netflix OSS](https://netflix.github.io/)
+[Microsoft OSS](https://opensource.microsoft.com/)
+[Google OSS](https://opensource.google/projects)
+[Apple OSS](https://opensource.apple.com/)
+[Meta OSS](https://opensource.fb.com/projects#filter)
+[Amazon OSS](https://github.com/aws?q=&type=all&language=&sort=stargazers)
+[Eclipse OSS](https://projects.eclipse.org/)
