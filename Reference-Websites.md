@@ -46,3 +46,5 @@
 46. [Awesome Mongo](https://github.com/ramnes/awesome-mongodb)
 47. [Awesome CnCf](https://github.com/wh211212/awesome-cloudnative)
 48. [Awesome containers](https://github.com/pditommaso/awesome-containers)
+49. [Awesome Testing](https://github.com/ZoranPandovski/awesome-testing-tools)
+50. [Awesome Chatbots](https://github.com/JStumpp/awesome-chatbots)
