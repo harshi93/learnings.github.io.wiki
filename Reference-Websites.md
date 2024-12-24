@@ -38,3 +38,7 @@
 38. [Awesome SAML](https://github.com/taiyeoguns/awesome-saml)
 39. [Awesome Serverless](https://github.com/anaibol/awesome-serverless)
 40. [Awesome DSA](https://github.com/necusjz/awesome-dsa)
+41. [Awesome NetEng](https://github.com/nyquist/awesome-networking)
+42. [Awesome DB](https://github.com/agarcialeon/awesome-database)
+43. [Free SaaS](https://github.com/LlamaGenAI/awesome-free-saas)
+44. [Awesome IoT](https://github.com/HQarroum/awesome-iot)
