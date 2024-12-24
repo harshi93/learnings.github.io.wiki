@@ -42,3 +42,7 @@
 42. [Awesome DB](https://github.com/agarcialeon/awesome-database)
 43. [Free SaaS](https://github.com/LlamaGenAI/awesome-free-saas)
 44. [Awesome IoT](https://github.com/HQarroum/awesome-iot)
+45. [Awesome Redis](https://github.com/JamzyWang/awesome-redis)
+46. [Awesome Mongo](https://github.com/ramnes/awesome-mongodb)
+47. [Awesome CnCf](https://github.com/wh211212/awesome-cloudnative)
+48. [Awesome containers](https://github.com/pditommaso/awesome-containers)
