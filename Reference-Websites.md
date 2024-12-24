@@ -34,3 +34,7 @@
 34. [Awesome React](https://github.com/enaqx/awesome-react)
 35. [Awesome OSS](https://github.com/sereneblue/awesome-oss)
 36. [PyQt tutorials](https://www.pythonguis.com/pyqt6-tutorial/#menu)
+37. [Awesome Frontend](https://github.com/trendmicro-frontend/awesome)
+38. [Awesome SAML](https://github.com/taiyeoguns/awesome-saml)
+39. [Awesome Serverless](https://github.com/anaibol/awesome-serverless)
+40. [Awesome DSA](https://github.com/necusjz/awesome-dsa)
