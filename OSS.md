@@ -5,3 +5,5 @@
 5. [Meta OSS](https://opensource.fb.com/projects#filter)
 6. [Amazon OSS](https://github.com/aws?q=&type=all&language=&sort=stargazers)
 7. [Eclipse OSS](https://projects.eclipse.org/)
+8. [Linkedin OSS](https://linkedin.github.io/)
+9. [Apache OSS](https://www.apache.org/index.html#projects-list)
