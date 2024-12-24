@@ -50,3 +50,4 @@
 50. [Awesome Chatbots](https://github.com/JStumpp/awesome-chatbots)
 51. [Awesome Caching](https://www.apache.org/index.html#projects-list)
 52. [Awesome MLOps](https://github.com/visenger/awesome-mlops?tab=readme-ov-file)
+53. [Golang Cli Tuts](https://github.com/charmbracelet/taskcli)
