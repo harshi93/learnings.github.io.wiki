@@ -1,0 +1,5 @@
+[Secure API](https://manage.auth0.com)
+[NoSQL DB](https://cloud.mongodb.com)
+[WAF + Exploitation Guard](https://dash.cloudflare.com)
+[Caching + SQL](https://dashboard.render.com)
+[Event Streaming](https://confluent.cloud)
