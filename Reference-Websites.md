@@ -51,3 +51,4 @@
 51. [Awesome Caching](https://www.apache.org/index.html#projects-list)
 52. [Awesome MLOps](https://github.com/visenger/awesome-mlops?tab=readme-ov-file)
 53. [Golang Cli Tuts](https://github.com/charmbracelet/taskcli)
+54. [Cheatsheets](https://quickref.me/)
