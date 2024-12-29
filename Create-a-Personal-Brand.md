@@ -42,19 +42,25 @@ Best content comes in story form
 
 # StoryBrand 7 part framework: 
 
-Character - desires something  that is hard to get 
+Build a Character 
+- desires something  that is hard to get 
 
-Problem - hard to get thing is the problem 
+Define a Problem - hard to get thing is the problem 
 
-Guide - due to hard to get problem character about to give up and guide appears 
+Guide through solution 
+- due to hard to get problem character about to give up and guide appears 
 
-Plan - guide has a plan  
+Devise a Plan 
+- guide has a plan  
 
-Call to action - calls character to take action 
+List actionable items
+- calls character to take action 
 
-Failure - avoids failure 
+Prevent Failure 
+- avoids failure 
 
-Success - achieve success 
+Celebrate Success 
+- achieve success 
 
  
 
