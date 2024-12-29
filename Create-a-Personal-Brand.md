@@ -1,4 +1,4 @@
-# Steps to create personal brand 
+# Find ways to
 
 Engage with audience,  
 
