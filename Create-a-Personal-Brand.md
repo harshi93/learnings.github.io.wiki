@@ -73,8 +73,7 @@ Human needs hierarchy for survival
 
 Everybody needs Food and drink, Safety and shelter, Companion and Be belonged - friendship 
 
-
-# Logical ordering of information is key to ensuring it is remembered 
+Logical ordering of information is key to ensuring it is remembered 
 
 Customer is hero, who is about to loose hope 
 
