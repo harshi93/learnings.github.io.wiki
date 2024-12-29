@@ -12,3 +12,5 @@
 12. Use the cause as guiding light
 13. Dont let others define your path
 14. Dont let opinion of others affect your goals and ambitions
+15. Innovations is necessary
+16. Do not compromise quality
