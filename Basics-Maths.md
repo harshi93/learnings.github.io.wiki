@@ -1,2 +1,1 @@
-# Calculate, x is what pct of y
-([final - start]/final) * 100
+[Math Formulas](https://www.calculatorsoup.com/calculators/math/)
