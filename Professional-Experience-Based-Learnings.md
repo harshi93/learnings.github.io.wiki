@@ -26,6 +26,17 @@
 
 # Cost To Consider
  - Software Licenses
+ - Query exectution costs
+ - Cost to miss 
+    - Restore Point Objective
+    - Restore Time Objective
+    - Service Level Agreements
+    - Service Level Objectives
+ - Cost of Human Errors 
+    - Due to fat fingering
+    - Due to fatigue
+    - Due to lack of knowledge
+    - Due to lack of training
  - Cross-region traffic
  - Ingress 
  - Egress
