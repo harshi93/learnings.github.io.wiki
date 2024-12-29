@@ -1,4 +1,4 @@
-1. Jammu to Baramulla
+1. Delhi to Baramulla
 2. Maharaja Express
    - 2a. Indian Splendour - 7days
    - 2b. Indian panorama - 7days
