@@ -6,7 +6,8 @@ ask question,
 
 spark conversations 
 
- 
+Inspire
+
 
 # Use posts
 
@@ -57,20 +58,32 @@ Success - achieve success
 
  
 
-# Key Points to Remember 
-Marketing message needs to be clear to customer needs 
+# Sinek Golden Circle 
+It suggests:
 
-Who you are  
+Vision message needs to be clear
 
-What you do 
+Should discuss who you are  
 
-Why choose you over others, how will our knowledge and skills help our content consumers meet survival needs 
+Should discuss What you do 
+
+Should discuss Why choose you over others, 
+
+
+# Key Points to remember
+Use the content to propel your cause, connect with followers
+
+When publishing content 
+- it should be something your followers can relate to
+- less is more
+- consistency is critical
+- it should discuss something you like and are knowledgeable about [e.g. teaching how to cook, teaching how to communicate]
 
 Human needs hierarchy for survival  
 
 Everybody needs Food and drink, Safety and shelter, Companion and Be belonged - friendship 
 
-Logical ordering of information is key to ensuring it is remembered 
+Logical ordering of information is key in ensuring it is remembered long-term
 
 Customer is hero, who is about to loose hope 
 
