@@ -1,3 +1,5 @@
+[Planned Itinerary](http://www.luxurytrainsindia.org/)
+
 1. Jaisalmer to Jodhpur
 2. Mumbai to Goa
 3. Mandapam to Rameshwaram
