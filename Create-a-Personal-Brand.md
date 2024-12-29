@@ -8,15 +8,15 @@ spark conversations
 
  
 
-# Use posts to: 
+# Use posts
 
-Socialize 
+To Socialize 
 
-Educate 
+To Educate 
 
-Entertain  
+To Entertain  
 
-Followup 
+To Followup 
 
 Gratitude and Humility is important 
 
@@ -28,7 +28,7 @@ Stay authentic
 
  
 
-# Grow your audience:  
+# Grow your audience
 
 Connect with influencer 
 
@@ -37,16 +37,6 @@ Share accolades
 Bragging is part of building the brand building 
 
 Best content comes in story form 
-
-
-# Point to Remember
-Marketing message needs to be clear to customer needs 
-
-Who you are  
-
-What you do 
-
-Why choose you over others, how will our knowledge and skills help our content consumers meet survival needs 
 
 
 # StoryBrand 7 part framework: 
@@ -68,6 +58,13 @@ Success - achieve success
  
 
 # Key Points to Remember 
+Marketing message needs to be clear to customer needs 
+
+Who you are  
+
+What you do 
+
+Why choose you over others, how will our knowledge and skills help our content consumers meet survival needs 
 
 Human needs hierarchy for survival  
 
