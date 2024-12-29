@@ -6,7 +6,7 @@ Knowing, I am responsible for smiles on faces of people
 2. Use my skills and knowledge to solve at least one problem for masses, and underprivileged
 3. Gain work experience at Trillion Dollar Public company
 
-# Goals In Progress:
+# Goals In Progress
 1. Learn from the best engineers of the world
 2. Being Remembered Forever
 
