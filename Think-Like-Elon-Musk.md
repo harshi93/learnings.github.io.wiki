@@ -8,7 +8,7 @@
 8. Failure is essential for growth
 9. Iterate often
 10. Realize the cause that drives you
-11. Take calculated
+11. Take calculated risks
 12. Use the cause as guiding light
 13. Dont let others define your path
 14. Dont let opinion of others affect your goals and ambitions
