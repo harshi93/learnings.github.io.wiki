@@ -3,8 +3,8 @@
 3. Mandapam to Rameshwaram
 4. Jammu to Baramulla
 5. Maharaja Express
-   - 5a. Heritage of India and 
-   - 5b. Indian panorama
+   - 5a. Indian Splendour - 7days
+   - 5b. Indian panorama - 7days
 6. Indian Odyssey
 7. Himalayan Queen Express aka Delhi-kalka
 8. Darjeeling Himalayan
@@ -14,6 +14,6 @@
 12. Maharastra Splendour
 13. Heritage Odyssey
 14. Golden Chariot
-    - 14a. Jewels of South
-    - 14b. Pride of Karnataka
+    - 14a. Jewels of South - 7days
+    - 14b. Pride of Karnataka - 7days
     - 14c. Dasara Tour (only in october)
