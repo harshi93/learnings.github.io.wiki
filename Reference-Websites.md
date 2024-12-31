@@ -52,3 +52,4 @@
 52. [Awesome MLOps](https://github.com/visenger/awesome-mlops?tab=readme-ov-file)
 53. [Golang Cli Tuts](https://github.com/charmbracelet/taskcli)
 54. [Cheatsheets](https://quickref.me/)
+55. [Python Design Patterns Tuts](https://github.com/faif/python-patterns)
