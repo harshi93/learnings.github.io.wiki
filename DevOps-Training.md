@@ -17,9 +17,7 @@
 
 # Pricing:
 For working professionals
-* Base Training - 199$ per month
-* Do my job - 799$ per month 
-* Training + Do my Job - 999$ per month
+* Training - 799$ per month
 
 For unemployed and college students - 49$ per month 
 * Trainings
