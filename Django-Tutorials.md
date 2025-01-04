@@ -3,5 +3,4 @@
 
 [Django + Redis + Celery + + MongoDB + Postgres + Docker](https://dev.to/thedevtimeline/add-mongodb-and-postgresql-in-django-using-docker-55j6)
 
-[Docker + MySQL + PgSQL + Mongo + Redis + Kafka]
-(https://dev.to/truongpx396/quickly-start-dev-environment-for-mysql-postgresql-mongodb-redis-and-kafka-using-docker-compose-40p9)
+[Docker + MySQL + PgSQL + Mongo + Redis + Kafka](https://dev.to/truongpx396/quickly-start-dev-environment-for-mysql-postgresql-mongodb-redis-and-kafka-using-docker-compose-40p9)
