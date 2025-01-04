@@ -1,17 +1,17 @@
 # Step-1: Define The Problem
-- Rushing to find a solution reduces chances of finding good solution
-- Identify the knowns, unknowns and challenges
-- Identify if good-enough outcome works or do we want perfect solution
-- List any known assumptions
-- List verifiable facts
-1. Understand the Problem
-2. Understand the context
+1. Rushing to find a solution reduces chances of finding good solution
+2. Identify the knowns, unknowns and challenges
+3. Identify if good-enough outcome works or do we want perfect solution
+4. List any known assumptions
+5. List verifiable facts
+6. Understand the Problem
+7. Understand the context
   - Identify the stakeholders
   - Identify the constraints
   - Identify the non-negotiables
   - Identify the success criteria
   - Identify the desired accuracy level [perfect response or good-enough response]
-3. Eval against the smarter framework
+8. Eval against the smarter framework
   - Is problem specific
   - is it measurable
   - is it actionable 
