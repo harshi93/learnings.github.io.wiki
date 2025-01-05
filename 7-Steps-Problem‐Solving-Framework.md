@@ -70,7 +70,7 @@ Use different perspective to evaluate the how long it will take to solve the pro
 > - What does end-product look like
 
 # Step-4: Work Planning
-## For Multi Month Projects work planning
+## For Multi Month Projects
 - Use Chunky Work Plan
 - Prepare for 2 weeks worth of work ahead
 - Regroup
@@ -132,5 +132,72 @@ We do all of the things state under **"Multi Month Projects Work Plan"** in one 
 > - To determine best and worst performers
 > - To reveal error in data sampling
 > - To reveal optimal and sub-optimal practices
+
+## Questions Based Method suggests:
+Systematically ask why, 5 times consecutively
+- To help drill down root cause of problem
+- To help shift focus to most critical aspects 
+
+## Driver of the Situation suggests:
+1. Determine the data quality
+2. Ensure data is reliable 
+3. For complex data, use multi-variance
+4. Use A/B Testing to generate data when data is lacking
+5. Bayesian is used to make inference from imperfect data
+
+## Prediction
+1. Account change in behavior of actor
+> - Use ML or scenario modelling
+2. Behavior prediction of rival is through game theory
+
 # Step-6: Synthesis of Problem-Solution Narrative
+1. Convert Insights to story
+2. Work in teams
+3. Discuss with teams to find relevant roles and responsibilities
+4. Work on central idea/thesis/governing thought
+> - Define solution in one sentence
+> - Define recommendation to achieve the solution
+5. Use either top-down [Hypothesis to Solution] or bottom-up [Solution to Hypothesis]
+6. Cycle between above two approaches as needed
+7. Keep in mind 
+> - Constantly review problem statement and understanding while considering newly acquired information 
+> - Remember to remove any irrelevant facts and information
+> - Consider only verified facts for conclusion
+8. Ask yourself
+> - Did you understand the problem correctly
+> - Do you understand the constraints applied
+> - Do you understand all the potential or known challenges you will encounter
+> - Do you have clear set of success criteria
+> - Are we ready to share solution with stakeholder
+> - Get second set of reviews before sharing your conclusions
+
 # Step-7: Communication of Problem-Solution
+1. Create persuasive narratives
+2. Communicate via compelling storytelling
+3. Explain, why change is necessary
+4. Organize thoughts
+> - from summary to reasoning 
+> - > start with governing thought 
+    - > state desired action
+      - > include supporting argument with data
+## Frameworks for Crafting Frameworks
+1. Argument Structure suggests
+> - suggesting change is introduced first
+> - causes with proof
+> - solution with data
+2. Grouping Structure suggests
+> - add Recommendations to do x/y/z
+> - add reasons
+> - add data
+3. Reveal Structure suggests
+> - What to do when audience skeptical from beginning
+> - Ask questions again and again until responses lead to conclusion
+
+# Points to Remember
+> - Use whiteboards and sticky notes
+> - Use props and demos
+> - People love stories and visuals
+> - People consumer information better with visuals
+> - Visuals are needed for memorable content
+> - let of quest for perfect response
+> - flexibility and iteration are key
