@@ -24,7 +24,7 @@
 >> - is there exploitational risks
 
 # Step-2: Disaggregate/Breakdown the Problem
-Step-1: **Logical Tree**
+## Step-1: **Build Your Logical Tree**
 1. Pinpoint, levers, factors, and components associated with problems
 > - Trunk = Problem
 > - Big branches = factors
@@ -39,12 +39,12 @@ Step-1: **Logical Tree**
 6. Details evolve our logical tree into hypothesis tree
 7. Logical trees should be **mutually exclusive** aka **there should be minimal to no overlap** and **collectively exhaustive** aka **include all ways to look at the problem**
 
-Step-2: **Hypothesis Tree**
+## Step-2: **Evolve Logical Tree into Hypothesis Tree**
 1. This is one of the many probable cause that needs to be validated
 2. Specific hypothesis are better for testing 
 3. Easy to test hypothesis allows us to look at problem from different perspective
 
-Step-3: **Cleaving Frames**
+## Step-3: **Use Cleaving Frames**
 
 Use different perspective to evaluate the how long it will take to solve the problem
 
@@ -54,7 +54,64 @@ Use different perspective to evaluate the how long it will take to solve the pro
 4. **cost/benefit** frame suggests to consider how much something is costing at hourly or financial basis and if the benefit yielded is signifcantly higher than that
 
 # Step-3: Prioritization of Problem
+## Find your critical path
+1. Direct effort with aim to apply least effort for max returns
+2. Collaborate and avoid bias
+3. Neglecting prioritization could lead to delusion of focus
+4. Optimize your critical path 
+> - Tackle things that have high impact and your ability to influence the actions necessary for outcomes is high
+> - Identify and eliminate things that offer little help toward solution
+> - Identify and eliminate things that are too hard to tackle
+5. 80% of outcomes are result of 20% of effort or 20% causes are reasons for 80% of problems
+6. Identify
+> - Who does what
+> - When it is due
+> - Why it is needed
+> - What does end-product look like
+
 # Step-4: Work Planning
+## For Multi Month Projects work planning
+- Use Chunky Work Plan
+- Prepare for 2 weeks worth of work ahead
+- Regroup
+- Analyse
+- Ask, are task for the week complete, 
+> - if yes: move forward
+> - if no: start steps 1-3
+
+## For One Day Answers
+We do all of the things state under **"Multi Month Projects Work Plan"** in one day by doing followin
+> - Identify Situation
+> - Record Observations
+> - Understand and Share Implications
+
+**Note:** Combining chunky work plan and gantt chart leads to balanced work plan
+- Use detailed work planning with due dates for individual tasks
+- Ensure delivery of individual work products is well within total allocated time for whole project
+- Leverage those with expertise you lack
+- Adopt a Proactive outlook
+- Diversity of perspective will enrich problem solving
+- Even with hammer in hand, not everything is a nail
+- Speak last to avoid sunflower effect, aka, its when your followers follow your decision because their view might contradict yours 
+
+## Account for Bias
+1. Availability Bias suggests:
+- We rely on what technique or method worked most recently 
+- ignore the unique characteristics of problem **[how new problem differs from last similar encounter]**
+- Did we take into account everyone's perspective to consider effect before making a decision
+2. Anchoring Bias suggests:
+> fixating on stats over present day situations
+3. Confirmation Bias suggests:
+> - We favor the information that supports our hypothesis against the one that is contrary to our hypothesis
+4. Loss-aversion
+> - Prefer avoiding loss over acquiring gains even when the possibility of postitive and negative outcomes are equivalent
+5. Over-optimism Bias suggests
+> - overly positive outlook
+> - overestimate likelihood of positive outcomes
+> - unrealistic expectations
+6. Democratic Bias
+> - It occurs when people avoid sharing their opinion to avoid dominance bias
+
 # Step-5: Analysis of Problem
 # Step-6: Synthesis of Problem-Solution Narrative
 # Step-7: Communication of Problem-Solution
