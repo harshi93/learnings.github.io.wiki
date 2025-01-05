@@ -94,7 +94,7 @@ We do all of the things state under **"Multi Month Projects Work Plan"** in one 
 - Even with hammer in hand, not everything is a nail
 - Speak last to avoid sunflower effect, aka, its when your followers follow your decision because their view might contradict yours 
 
-## Account for Bias
+## Biases in Decision Making
 1. Availability Bias suggests:
 - We rely on what technique or method worked most recently 
 - ignore the unique characteristics of problem **[how new problem differs from last similar encounter]**
@@ -103,7 +103,7 @@ We do all of the things state under **"Multi Month Projects Work Plan"** in one 
 > fixating on stats over present day situations
 3. Confirmation Bias suggests:
 > - We favor the information that supports our hypothesis against the one that is contrary to our hypothesis
-4. Loss-aversion
+4. Loss-aversion Bias suggests:
 > - Prefer avoiding loss over acquiring gains even when the possibility of postitive and negative outcomes are equivalent
 5. Over-optimism Bias suggests
 > - overly positive outlook
@@ -113,5 +113,24 @@ We do all of the things state under **"Multi Month Projects Work Plan"** in one 
 > - It occurs when people avoid sharing their opinion to avoid dominance bias
 
 # Step-5: Analysis of Problem
+1. Get a 30,000 foot view of the problem
+## Heuristics System suggests
+- Solution with least assumptions tends to be correct one 
+- Evaluate if 80% of problem stems from 20% of causes
+- Determine Breakeven point 
+> - to calculate sales volume needed to cover fix costs and variable costs per unit sold
+- Evaluate against rule of 72 for financial scenarios to determine no years required to double the invested money
+> - 72/(Annual growth rate of invested money)
+
+## Pitfalls of Heuristics 
+1. Substitution Heuristics - we answer question other than what was asked
+2. Availability Heuristics - we overestimate probability of occurrence of something because it is easy to remember
+
+## Summary of Statistics suggests
+1. Calculate **average, median and mode** to **measure central tendency and data distribution**
+2. Analyze **Outliers** 
+> - To determine best and worst performers
+> - To reveal error in data sampling
+> - To reveal optimal and sub-optimal practices
 # Step-6: Synthesis of Problem-Solution Narrative
 # Step-7: Communication of Problem-Solution
