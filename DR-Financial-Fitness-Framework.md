@@ -27,6 +27,11 @@
 1. Avoid Debt at all costs
 2. Don't Borrow to invest in stocks
 3. Use minimum necessary period for mortgages [Signup for 15 instead of 30 years]
+4. Choose mutual funds that have win rate above market average for 5-10 years and Invest
+> - 25% in Blue Chip Fund
+> - 25% in Growth Equity Fund
+> - 25% in Aggressive Growth Fund
+> - 25% in International Funds
 
 # Surround Yourself With
 1. Tax Planners
