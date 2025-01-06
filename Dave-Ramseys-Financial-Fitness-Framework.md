@@ -8,7 +8,7 @@
 ## Step-3. Grow your emergency fund 
 > - To meet 6 months of living expenses
 
-## Step-4. Invest 15% in Retirement Fund Accounts
+## Step-4. Invest in Retirement Fund
 > - Invest 5% in Roth IRA
 > - Invest 5% in 401k
 > - Invest 5% in mutual funds or Work sponsored tax deferred investment plan
