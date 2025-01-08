@@ -35,4 +35,5 @@
 > - Kafka topics created 
 > - Alert rules setup 
 > - Logging levels tuned
-8. Is this high traffic application 
+8. Is this high traffic application
+9. Known Observations/Bugs ? 
