@@ -26,13 +26,13 @@
 5. Do we need to send out communication ?
 6. Will app be accessible During the change or down ?
 7. Do we have 
-- Required ports opened in network
-- Proxy configurations in place 
-- IPs whitelisted
-- Database tables created 
-- Database users created
-- Database index created
-- Kafka topics created 
-- Alert rules setup 
-- Logging levels tuned
+> - Required ports opened in network
+> - Proxy configurations in place 
+> - IPs whitelisted
+> - Database tables created 
+> - Database users created
+> - Database index created
+> - Kafka topics created 
+> - Alert rules setup 
+> - Logging levels tuned
 8. Is this high traffic application 
