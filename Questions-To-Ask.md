@@ -18,3 +18,21 @@
 1. Do we know what triggered the problem
 2. Are there symptoms that we can alert on
 
+# Change Requests
+1. What is changing ?
+2. What is triggering a change ?
+3. Impact of change is isolated or does affect more than 1 service
+4. Do we have all the necessary approvals ?
+5. Do we need to send out communication ?
+6. Will app be accessible During the change or down ?
+7. Do we have 
+- Required ports opened in network
+- Proxy configurations in place 
+- IPs whitelisted
+- Database tables created 
+- Database users created
+- Database index created
+- Kafka topics created 
+- Alert rules setup 
+- Logging levels tuned
+8. Is this high traffic application 
