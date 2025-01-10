@@ -6,6 +6,6 @@
 6. React nicely and you can influence someones response by 75% in your favor
 7. Always focus on De-escalating the situation
 8. Buddhist Principles for Better Relationships
-- Know everyone is seeking happiness for themselves
-- Understand no one is all good or all bad
-- Only thing constant is change
+> - Know everyone is seeking happiness for themselves
+> - Understand no one is all good or all bad
+> - Only thing constant is change
