@@ -1,3 +1,4 @@
+# High Performance = Good Habits +  High Confidence
 # Physical Fitness is critical
 # Deliberation in picking habits
 # Concious practice of habits is important
