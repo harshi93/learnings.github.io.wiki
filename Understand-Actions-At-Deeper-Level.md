@@ -1,6 +1,6 @@
-# Understand Cause Driving Action
+# Understand Cause
 
-# Understand Thought Driving Action
+# Understand Governing Thought 
 > - Thoughts and Belief trigger our actions
 
 # Do you believe what you see/read
