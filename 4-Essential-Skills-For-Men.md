@@ -48,6 +48,6 @@
 > - Being Glued to Screen all the time
 2. It is okay to stepback and recharge
 
-# Notes
+# Bonus
 1. Strong Inside = Stronger Outside
 2. Healing = Reprogram yourself from being in survival mode to being always conscious
