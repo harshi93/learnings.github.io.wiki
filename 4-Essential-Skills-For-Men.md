@@ -14,7 +14,7 @@
 2. Fear - shields us from threats
 3. Discussion - prevents us from consuming toxic or unrealistic information
 
-# How to Master Love and Being Vulnerable 
+# Master Love and Being Vulnerable 
 1. Nourish love with happiness
 2. Share love with others
 3. Bigger heart = more compassion
